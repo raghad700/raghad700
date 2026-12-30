@@ -10,7 +10,7 @@ Currently, I serve as a Technical Mentor at MozaicAI Solutions for OpenMind, an 
 
 | Project | Focus |
 | --- | --- |
-| [Syrian Conflict Analysis (2011–2023)](https://github.com/raghad700/Depth_Analysis_of_the_Syrian_Conflict_Dataset_from2011-2023) | Humanitarian data analysis, visualization and contextual interpretation using UCDP data. [Read the Arabic report](https://drive.google.com/file/d/1nJdePwmc4Fhl58x7lp9vgYSvcJXmkGE4/view?usp=drive_link) |
+| [Syrian Conflict Analysis (2011–2023)](https://github.com/raghad700/Syrian-Conflict-Analysis) | Humanitarian data analysis, visualization and contextual interpretation using UCDP data. [Read the Arabic report](https://drive.google.com/file/d/1nJdePwmc4Fhl58x7lp9vgYSvcJXmkGE4/view?usp=drive_link) |
 | [OpenMind](https://github.com/raghad700/openmind-revamped) | Collaborative educational project exploring AI, game-based learning and personalized learning. |
 | [NYC Education Survey (2012)](https://github.com/raghad700/NYC-Education-Survey-2012-Analysis) | Exploratory analysis of school survey responses and learning environments. |
 | [Telecom Customer Churn Prediction](https://github.com/raghad700/Telecom-Customer-Churn-Prediction) | Predictive modeling and customer behavior analysis. |
